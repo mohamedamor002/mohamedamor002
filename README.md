@@ -1,4 +1,4 @@
-# Bonjour, je suis Mohamed 👋
+# Bonjour, je suis Mohamed 
 
 Élève ingénieur en données à **IMT Mines Albi**, en double diplôme avec **ESPRIT**.
 Actuellement alternant chez **WEDR**, à Paris.
