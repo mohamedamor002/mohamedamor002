@@ -1,7 +1,7 @@
 # Bonjour, je suis Mohamed 
 
 Élève ingénieur en données à **IMT Mines Albi**, en double diplôme avec **ESPRIT**.
-Actuellement alternant chez **WEDR**, à Paris.
+Actuellement alternant chez **WEDR - Stanwell Consulting**, à Paris.
 
 J'aime construire des applications de données et d'IA de bout en bout, du modèle jusqu'au déploiement.
 
